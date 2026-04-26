@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2 - KFC</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+
+      h1 {
+        color: #333;
+      }
+
+      h2 {
+        color: #555;
+      }
+      h3{
+        color: #980000;
+      }
+
+      video {
+        display: block;
+        margin: 20px auto;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 5rem;
+      }
+
+      img {
+        display: block;
+        margin: 20px auto;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 5rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 style="text-align: center">Task 2 - KFC</h1>
+    <br /><br /><br />
+    <h1>Members:</h1>
+    <h1>Froyd D. Carbajosa</h1>
+    <h1>Jhon Kyle L. Collados</h1>
+    <h1>Ethan Mar D. Demeterio</h1>
+    <h1>Program & Set: BSIT-2C</h1>
+
+    <br /><br /><br />
+
+    <h2>
+      1. Drop The existing table branch. Create the following relations under
+      IT223 database. BNO and SNO are primary keys.
+    </h2>
+    <h3>Answer: </h3>
+    <video controls>
+      <source src="vid/number 1.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      2. Can you insert record (S3, Jean,300) into STAFF relation? If YES, what
+      is the message? If NO, what is the message? Why it cannot be inserted?
+    </h2>
+    <h3>Answer: Yes, 1 row inserted. </h3>
+    <video controls>
+      <source src="vid/number 2.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      3. Delete staff S3. Is it successful? Yes/No
+    </h2>
+    <h3>Answer: Yes</h3>
+    <video controls>
+      <source src="vid/number 3.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      4. Create a FOREIGN KEY in the branch relation
+    </h2>
+    <h3>Answer: </h3>
+    <video controls>
+      <source src="vid/number 4.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      5. Can you insert record (S3, Jean,300) into STAFF relation?
+If YES, what is the message?
+If NO, what is the message? Why it cannot be inserted?
+    </h2>
+    <h3>Answer: No, the record cannot be inserted because the Bno column only has dropdown options</h3>
+    <video controls>
+      <source src="vid/number 5.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      6. Can you update the Branch # of John to 300.
+UPDATE staff SET bno = 300 WHERE sno = 2;
+If YES, what is the message?
+If NO, what is the message? Why it cannot be updated?
+    </h2>
+    <h3>Answer: No, Cannot add or update a child row: a foreign key constraint fails (hr2.`staff`, CONSTRAINT staff_branch FOREIGN KEY (Bno) REFERENCES branch (Bno) ON DELETE CASCADE ON UPDATE NO ACTION)</h3>
+
+    <video controls>
+      <source src="vid/number 6.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      7. Insert record (300, Tagum) into BRANCH relation. Is it successful? Yes/No
+    </h2>
+    <h3>Answer: Yes</h3>
+    <video controls>
+      <source src="vid/number 7.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      8. Can you insert record (S3, Jean,300) into STAFF relation?
+If YES, what is the message?
+If NO, what is the message? Why it cannot be inserted?
+    </h2>
+    <h3>Answer: Yes, 1 row inserted.</h3>
+    <video controls>
+      <source src="vid/number 8.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      9. Delete Branch 100 in the BRANCH relation Is it successful? Yes/No
+    </h2>
+    <h3>Answer: Yes</h3>
+    </h2>
+    <video controls>
+      <source src="vid/number 9.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      10. What happen to the records under STAFF relation?
+    </h2>
+    <h3>Answer: The records in the STAFF relation that reference the deleted branch are also deleted due to the CASCADE DELETE constraint.</h3>
+    <img src="img/number 10.png" alt="">
+
+    <h2>
+      11. Drop the FOREIGN KEY of the STAFF relation
+    </h2>
+    <h3>Answer: </h3>
+    <video controls>
+      <source src="vid/number 11.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      12. Create a new FOREIGN KEY in the STAFF relation
+    </h2>
+    <h3>Answer: </h3>
+    <video controls>
+      <source src="vid/number 12.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      13. Can you delete Panabo branch?
+If YES, what is the message?
+If NO, what is the message? Why it cannot be deleted?
+    </h2>
+    <h3>Answer: Yes, 1 row affected.</h3>
+    <video controls>
+      <source src="vid/number 13.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      14. Can you update Panabo branch number from 100 into 500?
+If YES, what is the message?
+If NO, what is the message? Why it cannot be updated?
+    </h2>
+    <h3>Answer: Yes, 1 row affected.</h3>
+    <video controls>
+      <source src="vid/number 14.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <h2>
+      15. Examine the STAFF and BRANCH relations what have you observed?
+    </h2>
+    <h3>Answer: The STAFF relation has a foreign key constraint referencing the BRANCH relation, ensuring referential integrity between the two tables.</h3>
+    
+    <br /><br />
+     
+
+    <br /><br />
+    <img src="img/meme.webp" alt="" />
+  </body>
+</html>
